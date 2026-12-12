@@ -32,7 +32,7 @@ module "resource_group" {
 module "server_cert" {
   count                  = var.existing_sm_instance_guid != null ? 1 : 0
   source                 = "terraform-ibm-modules/secrets-manager-private-cert/ibm"
-  version                = "1.12.19"
+  version                = "1.12.20"
   cert_name              = "${var.prefix}-server-cert"
   cert_description       = "Server certificate for LB listener TLS and pool client auth"
   cert_common_name       = "${var.prefix}-server.example.com"
